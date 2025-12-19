@@ -1,11 +1,12 @@
 @import "tailwindcss";
 
-:root {
-    color-scheme: light dark;
-}
+@custom-variant dark (&:where(.dark, .dark *));
 
-html.dark {
-    color-scheme: dark;
+@theme {
+    --color-gray-900: #111827;
+    --color-gray-100: #f3f4f6;
+    --color-black: #000000;
+    --color-white: #ffffff;
 }
 
 body {
